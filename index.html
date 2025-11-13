@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Varun Kashetty Portfolio</title>
+
+  <!-- Styles & fonts-->
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+</head>
+
+<!-- Hide everything except #preloader until JS removes this class -->
+<body class="hide-content">
+
+  <!-- ⏳ PRE-LOADER (visible ~2–3 s) -->
+  <div id="preloader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- 🎨  Optional animated background canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- 🔝 NAVBAR -->
+  <nav class="topnav">
+    <a href="#overview">Overview</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+
+    <div class="nav-right">
+      <button id="theme-toggle">🌞</button>
+      <img src="images/menu icon.png" alt="Menu" class="menu-icon" onclick="toggleProfileMenu()">
+    </div>
+  </nav>
+
+  <!-- 📂  PROFILE DROPDOWN -->
+  <div class="profile-menu" id="profileMenu">
+    <a href="mailto:varunkashetty70@email.com" target="_blank">
+      <img src="images/gmail.png" class="icon"> Email
+    </a>
+    <a href="https://github.com/Varun-git07" target="_blank">
+      <img src="images/github.webp" class="icon"> GitHub
+    </a>
+    <a href="www.linkedin.com/in/varun-kashetty-313a232a4" target="_blank">
+      <img src="images/linkedin.webp" class="icon"> LinkedIn
+    </a>
+  </div>
+
+  <header class="hero flex-hero">
+  <!-- bigger, card-style profile block -->
+  <div class="profile-card">
+    <img src="images/profile.jpeg" alt="Profile" class="profile-photo">
+  </div>
+
+  <div class="hero-text">
+    <h1 class="greeting">Hi, I'm <span>Varun Kashetty</span></h1>
+    <p class="role">ECE Student&nbsp;|&nbsp;B.Tech&nbsp;|&nbsp;Final Year</p>
+    <a href="assets/Varun-Kashetty-Resume.pdf" class="resume-btn" download>
+      📄 Download Resume
+    </a>
+  </div>
+  </header>
+
+  <!-- 🌟 MAIN CONTENT -->
+  <main class="content">
+
+    <!-- Overview -->
+    <section class="card" id="overview" data-aos="fade-up">
+      <h2>Overview</h2>
+      <p>I’m Varun Kashetty, an Electronics and Communication Engineering student from CMR Engineering College. I design innovative projects using micro-controllers and sensors with a focus on embedded systems, IoT, and automation.</p>
+    </section>
+
+    <!-- Projects -->
+    <section class="card" id="projects" data-aos="fade-up">
+      <h2>Projects</h2>
+      <div class="project-gallery">
+
+        <div class="project-item" data-aos="zoom-in">
+          <h3>🎶 Musical Buzzer</h3>
+          <ul><li>Arduino, buzzer & LEDs synch birthday tune.</li></ul>
+        </div>
+
+        <div class="project-item" data-aos="zoom-in">
+          <h3>🎙️ Voice-Controlled LEDs</h3>
+          <ul><li>Bluetooth voice commands toggle LEDs.</li></ul>
+        </div>
+
+        <div class="project-item" data-aos="zoom-in">
+          <h3>🌡️ Temperature-Based Fan</h3>
+          <ul><li>LM35 & Arduino auto-adjust fan speed.</li></ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="card" id="education" data-aos="fade-up">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>SSC</strong> – Chandra's School (98%) - 2020</li>
+        <li><strong>Intermediate</strong> – Sri Chaitanya (80%) - 2022</li>
+        <li><strong>B.Tech (ECE)</strong> – CMR Engineering (CGPA 8.4) - 2026</li>
+      </ul>
+    </section>
+
+    <!-- Certificates -->
+    <section class="card" id="certificates" data-aos="fade-up">
+      <h2>Certificates</h2>
+      <ul>
+        <li><a href="certificates/tcs-softskills.pdf" target="_blank">Soft Skills – TCS iON</a></li>
+        <li><a href="certificates/iot-cisco.pdf" target="_blank">Introduction to IoT – Cisco</a></li>
+        <li><a href="certificates/java-c-iitb.pdf" target="_blank">C & Java – IIT Bombay</a></li>
+        <li><a href="certificates/arduino-iitb.pdf" target="_blank">Arduino – IIT Bombay</a></li>
+      </ul>
+    </section>
+
+    <!-- Skills -->
+    <section class="card" id="skills" data-aos="fade-up">
+      <h2>Skills</h2>
+      <ul>
+        <li>Programming: C, C++, Java</li>
+        <li>Electronics: Arduino, Sensors</li>
+        <li>Web: HTML, CSS (Basic)</li>
+        <li>Soft Skills: Communication, Teamwork</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section class="card" id="contact" data-aos="fade-up">
+      <h2>Contact Me</h2>
+      <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea rows="5" name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- 🦶 FOOTER -->
+  <footer>
+    <p>Email: varunkashetty70@email.com | GitHub: github.com/Varun-git07 | LinkedIn: www.linkedin.com/in/varun-kashetty-313a232a4</p>
+  </footer>
+
+  <!-- ⬆️ Scroll Button -->
+  <div class="scroll-to-top" onclick="scrollToTop()">⬆</div>
+
+  <!-- 📜 JS Libraries & custom script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
